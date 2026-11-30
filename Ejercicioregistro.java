@@ -14,7 +14,6 @@ public class Ejercicioregistro {
         String motivoConsulta;
         String prioridad;
 
-        // Nombre completo
         do {
             System.out.print("Ingrese el nombre completo: ");
             nombre = teclado.nextLine();
@@ -25,7 +24,6 @@ public class Ejercicioregistro {
 
         } while (nombre.trim().isEmpty() || nombre.trim().split(" ").length < 2);
 
-        // Documento
         do {
             System.out.print("Ingrese el documento: ");
             documento = teclado.nextLine();
@@ -40,7 +38,7 @@ public class Ejercicioregistro {
                 || documento.length() < 6
                 || documento.length() > 10);
 
-        // Edad
+        
         do {
             System.out.print("Ingrese la edad: ");
             edad = teclado.nextInt();
@@ -53,7 +51,6 @@ public class Ejercicioregistro {
 
         teclado.nextLine();
 
-        // Tipo de usuario
         do {
             System.out.print("Ingrese el tipo de usuario (estudiante, docente o administrativo): ");
             tipoUsuario = teclado.nextLine().toLowerCase();
@@ -82,7 +79,7 @@ public class Ejercicioregistro {
 
         teclado.nextLine();
 
-        // Motivo de consulta
+        
         do {
 
             System.out.print("Ingrese el motivo de consulta: ");
@@ -94,7 +91,7 @@ public class Ejercicioregistro {
 
         } while (motivoConsulta.trim().isEmpty());
 
-        // Casos considerados de prioridad alta
+        //casos de prioridad alta
         String[] casosAlta = {
             "fiebre alta",
             "dolor de cabeza",
@@ -113,7 +110,6 @@ public class Ejercicioregistro {
             }
         }
 
-        // Resumen final
         System.out.println("\n=========== INFORMACIÓN DEL PACIENTE ===========");
         System.out.println("Nombre: " + nombre);
         System.out.println("Documento: " + documento);
@@ -123,6 +119,5 @@ public class Ejercicioregistro {
         System.out.println("Motivo de consulta: " + motivoConsulta);
         System.out.println("Prioridad de atención: " + prioridad);
 
-        teclado.close();
     }
 }
